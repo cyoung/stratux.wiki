@@ -27,3 +27,11 @@ Positive. AHRS does not work in flight. Coordinated turns will read as climbs, b
 ## How do I view Stratux status? How do I change Stratux settings?
 
 Visit the status page by connecting to the Stratux Wifi hotspot and visiting http://192.168.10.1 in a browser. You can view status (traffic, weather, GPS) and change configurations.
+
+## How can I contribute to the project?
+
+Check out the document on [contributing](https://github.com/cyoung/stratux/blob/master/CONTRIBUTING.md).
+
+## I found a bug. How do I report it?
+
+There's more information on reporting issues in the [contributing](https://github.com/cyoung/stratux/blob/master/CONTRIBUTING.md#issues) document, including a bug report template. You're welcome to post bug reports on Reddit, but they're more likely to get looked at if you also create an issue on GitHub.
