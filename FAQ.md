@@ -58,6 +58,10 @@ Plug the 978 MHz SDR back in.
 
 `# shutdown -r now`
 
+## I have dual SDRs.  My EFB says that all of the displayed traffic is from 978 MHz UAT, but the Stratux web interface is showing no 978 MHz UAT messages and a whole bunch of 1090 MHz ES messages.  What's up?
+
+This is a known issue.  Stratux reports all traffic as coming from UAT.  If you turn on traffic source identification in the settings tab it will prepend call signs with either u or e depending on the source (UAT or ES, respectively). 
+
 ## How can I contribute to the project?
 
 Check out the document on [contributing](https://github.com/cyoung/stratux/blob/master/CONTRIBUTING.md).
