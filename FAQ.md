@@ -28,6 +28,36 @@ Positive. AHRS does not work in flight. Coordinated turns will read as climbs, b
 
 Visit the status page by connecting to the Stratux Wifi hotspot and visiting http://192.168.10.1 in a browser. You can view status (traffic, weather, GPS) and change configurations.
 
+## I have two SDRs and used tuned antennas.  How do I ensure Stratux uses the correct SDR for the antenna hooked up to it?
+
+You can name the SDRs to let Stratux know which to use for which purpose.
+
+First log into the Raspberry Pi using your favorite ssh client.  The user is 'pi' and the default password is 'raspberry'.
+
+Switch to root.
+
+`$ sudo su -`
+
+Depending on the version of Stratux some or all of the following commands may be required to shut down the Stratux processes.
+
+`# service stratux stop`
+
+`# screen -x stratux` Ctrl-C
+
+`# screen -x dump1090` Ctrl-C
+
+Ensure only the 978 MHz SDR is plugged in.
+
+`# rtl_eeprom -d 0 -s stratux:978`
+
+Unplug the 978 MHz SDR and plug in the 1090 MHz SDR.
+
+`# rtl_eeprom -d 0 -s stratux:1090`
+
+Plug the 978 MHz SDR back in.
+
+`# shutdown -r now`
+
 ## How can I contribute to the project?
 
 Check out the document on [contributing](https://github.com/cyoung/stratux/blob/master/CONTRIBUTING.md).
