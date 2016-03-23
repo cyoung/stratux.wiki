@@ -19,6 +19,6 @@ channel=9 or channel=2
 
 Type:
 
-`sudu nano /etc/hostpad/hostpad.conf`
+`sudo nano /etc/hostapd/hostapd.conf`
 
 to open the file in the text editor!
