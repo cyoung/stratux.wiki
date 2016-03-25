@@ -4,7 +4,10 @@ First NANO! Nano is a text editor for unix operating systems. It is all keyboard
 
 [More info on NANO here!](http://www.howtogeek.com/howto/42980/the-beginners-guide-to-nano-the-linux-command-line-text-editor/)
 
-The file to edit is: /etc/hostapd/hostapd.conf
+If you are using an edimax wifi adaptor the file to edit is: /etc/hostapd/hostapd-edimax.conf
+
+If you are using a RaspberryPi3 or another wifi adaptor the file to edit is: /etc/hostapd/hostapd.conf
+
 
 Change the line "ssid=stratux" to "ssid=Stratux001" or "ssid=StratuxBob" or whatever.
 Some people like to change this to the N-Number of their Aircraft: "ssid=N3558D"
@@ -20,5 +23,10 @@ channel=9 or channel=2
 Type:
 
 `sudo nano /etc/hostapd/hostapd.conf`
+
+Or
+
+`sudo nano /etc/hostapd/hostapd-edimax.conf`
+
 
 to open the file in the text editor!
