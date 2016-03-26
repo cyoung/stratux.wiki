@@ -33,5 +33,6 @@ to open the file in the text editor!
 
 
 This can be done automatically by a script!
-This script was created by a reddit user
+A Reddit user created a great script!!
+Thanks THOKK!!!! https://www.reddit.com/user/thokk
 https://www.reddit.com/r/stratux/comments/4c0ffw/change_ssid_bash_script/
