@@ -30,3 +30,7 @@ Or
 
 
 to open the file in the text editor!
+
+
+This script was created by a reddit user
+https://www.reddit.com/r/stratux/comments/4c0ffw/change_ssid_bash_script/
