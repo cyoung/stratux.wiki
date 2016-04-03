@@ -1,3 +1,9 @@
+#### [New script to automate the process here.](https://github.com/cyoung/stratux/wiki/Change-SSID,-Channel,-or-Encryption)
+
+
+
+***
+
 After [SSH-ing into your Stratux](https://github.com/cyoung/stratux/wiki/SSH-into-Stratux) you will need to change the contents of a file. 
 
 First NANO! Nano is a text editor for unix operating systems. It is all keyboard based so put away your mouse!
