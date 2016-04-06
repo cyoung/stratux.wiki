@@ -1,4 +1,4 @@
-For posterity:
+[Read this for some background and updated information](https://github.com/cyoung/stratux/pull/279)
 
 [SSH into Stratux](https://github.com/cyoung/stratux/wiki/SSH-into-Stratux) and do:
 
