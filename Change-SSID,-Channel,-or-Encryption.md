@@ -2,6 +2,10 @@
 
 Lets assume we are using a Stratux not connected to a internet accessible network. 
 
+If your Stratux is connected to an internet accessible network then replace steps 4-6 with
+
+`wget -c https://raw.githubusercontent.com/cyoung/stratux/master/image/hostapd_manager.sh`
+
 
 #### Creating the script on your Stratux:
 
