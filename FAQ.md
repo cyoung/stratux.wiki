@@ -30,6 +30,8 @@ Visit the status page by connecting to the Stratux Wifi hotspot and visiting htt
 
 ## I have two SDRs and used tuned antennas.  How do I ensure Stratux uses the correct SDR for the antenna hooked up to it?
 
+[Read this for some background and updated information](https://github.com/cyoung/stratux/pull/279)
+
 You can name the SDRs to let Stratux know which to use for which purpose.
 
 First log into the Raspberry Pi using your favorite ssh client.  The user is 'pi' and the default password is 'raspberry'.
