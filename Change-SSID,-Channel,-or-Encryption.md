@@ -9,7 +9,7 @@ If your Stratux is connected to an internet accessible network then replace step
 
 #### Creating the script on your Stratux:
 
-1) Open this page in a browser and copy the contents: [hostapd_manager.sh](https://raw.githubusercontent.com/cyoung/stratux/master/image/hostapd_manager.sh)
+1) While your PC is connected to an internet accessible network, open this page in a browser and copy the contents: [hostapd_manager.sh](https://raw.githubusercontent.com/cyoung/stratux/master/image/hostapd_manager.sh)
 
 2) You will then have to [SSH into your Stratux](https://github.com/cyoung/stratux/wiki/SSH-into-Stratux).
 
