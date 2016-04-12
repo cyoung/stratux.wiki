@@ -64,6 +64,8 @@ You can also combine options like this:
 
 To reboot just type... `reboot` and press ENTER
 
+Here is a link to a Reddit post which might help answer a few questions if you're stuck.[Trying to create the said, channel change sctipt](https://www.reddit.com/r/stratux/comments/4ee872/trying_to_create_the_ssid_channel_change_script?sort=old)
+
 ***
 ####If you change the SSID of your stratux it might need to be changed in your EFB apps also!!!!
 ***
