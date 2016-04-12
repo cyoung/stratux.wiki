@@ -17,7 +17,8 @@ If your Stratux is connected to an internet accessible network then replace step
 
 4) Type `nano hostapd_manager.sh` (This will open a unix text editor)
 
-5) With the text copied you just have to paste the text into your SSH app
+5) With the text copied you just have to paste the text into your SSH app(If you are using putty just right click. 
+If that fails you will need to google how to paste with your SSH application)
 
 6) When all the text is copied into the editor press CTRL+X (to exit the editor), then press "y" (to confirm you want to save the file), then press ENTER (to except the file name)
 
