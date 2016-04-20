@@ -1,3 +1,4 @@
+## Work in progress
 There are a few ways to set up your stratux. The methods depend on what kind of Stratux you are trying to build. 
 
 To build a Stratux you will need a SBC.
