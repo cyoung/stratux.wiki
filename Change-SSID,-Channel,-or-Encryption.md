@@ -26,6 +26,8 @@ If that fails you will need to google how to paste with your SSH application)
 
 ********We are now ready to run the script but you will need to know how!******** 
 
+### USAGE
+
 Typing `./hostapd_manager.sh` will run the script and display the help file but not make any changes to your Stratux.
 
         #### Stratux HOSTAPD Settings ####
