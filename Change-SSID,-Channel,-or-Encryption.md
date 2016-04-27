@@ -1,4 +1,4 @@
-**_If you are using update-stratux-v0.8r2-d9e556acba.sh 12-Apr-2016 14:15 or later then skip to the USAGE section. The file is included now._**
+**_If you are using Stratux v0.8r2 d9e556acba.sh 12-Apr-2016 14:15 or later then skip to the USAGE section. The file is included now._**
 
 ### This script will allow you to change the SSID of your Stratux, Change the WiFi channel, and enable or disable WiFi security.
 
