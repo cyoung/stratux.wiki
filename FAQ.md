@@ -2,7 +2,7 @@ Hi! Please use your browser's search functionality to explore this page. Search 
 
 ## What GPS should I use?
 
-The [currently recommended unit is the VK-172](https://www.reddit.com/r/stratux/comments/4133z1/where_are_we_going_with_ry835ai/). The RY835AI chip has some stability issues with GPS, and the AHRS is not working yet.
+The currently recommended unit is the remote-mounted [VK-162](https://www.amazon.com/Stratux-Vk-162-Remote-Mount-USB/dp/B01EROIUEW). The VK-172 is fully supported too, but may suffer from interference due to close proximity to the SDR. The RY835AI chip has some stability issues with GPS, and the AHRS is not working yet.
 
 ## How should I wire the RY835AI GPS/AHRS chipset?
 
