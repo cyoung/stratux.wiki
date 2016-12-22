@@ -1,6 +1,6 @@
 ### This script will allow you to change the SSID of your Stratux, Change the WiFi channel, and enable or disable WiFi security.
 
-As of version 1.0 this script is now included in the basic Stratux software and you can skip to **Usuage**
+As of version 1.0 this script is now included in the basic Stratux software and you can skip to **Usage**
 
 Lets assume we are using a Stratux not connected to a internet accessible network. 
 
