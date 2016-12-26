@@ -19,7 +19,7 @@ If you are using a RaspberryPi3 or another wifi adaptor the file to edit is: /et
 Change the line "ssid=stratux" to "ssid=Stratux001" or "ssid=StratuxBob" or whatever.
 Some people like to change this to the N-Number of their Aircraft: "ssid=N3558D"
 
-If you cannot find these line in either file then the file to edit is: /etc/hostapd/hostapd.user
+If you cannot find this line in either file then the file to edit is: /etc/hostapd/hostapd.user
 
 You can also change the channel in this file.
 
