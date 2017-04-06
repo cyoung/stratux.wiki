@@ -2,13 +2,17 @@ Hi! Please use your browser's search functionality to explore this page. Search 
 
 ## What GPS should I use?
 
-The currently recommended unit is the remote-mounted [VK-162](https://www.amazon.com/Stratux-Vk-162-Remote-Mount-USB/dp/B01EROIUEW). The VK-172 is fully supported too, but may suffer from interference due to close proximity to the SDR. The RY835AI chip has some stability issues with GPS, and the AHRS is not working yet.
+The currently recommended unit is the remote-mounted [VK-162](https://www.amazon.com/Stratux-Vk-162-Remote-Mount-USB/dp/B01EROIUEW). The VK-172 is fully supported too, but may suffer from interference due to close proximity to the SDR. The RY835AI works well as a GPS however the AHRS implementation will not work, however the RY836AI has a newer chipset and can drive the Stratux AHRS code.
 
-## How should I wire the RY835AI GPS/AHRS chipset?
+## Is AHRS working? Can I use Stratux to power [my EFB]'s synthetic vision?
+
+AHRS functionality is currently a GPS Pseudo AHRS but beta testing a full AHRS implementation based on the MPU 9250 is ongoing. Support for synthetic vision within EFB's is up to the EFB developers.
+
+## How should I wire the RY836AI GPS/AHRS chipset?
 
 Wire your chip up as follows:
 
-* RY835AI -> Pi
+* RY836AI -> Pi
     1. VDD -> PIN 02 (power)
     1. GND -> PIN 06 (power)
     1. SDA1 -> PIN 03 (AHRS)
@@ -16,17 +20,19 @@ Wire your chip up as follows:
     1. TXD -> PIN 10 (GPS)
     1. RXD -> PIN 08 (GPS)
 
-## Is AHRS working? Can I use Stratux to power [my EFB]'s synthetic vision?
+## How should I wire an MPU 9250 AHRS chipset?
 
-No. AHRS functionality is partial at best, but under development.
+Wire your chip up as follows:
 
-## Are you sure AHRS doesn't work? It seems fine on the ground as I wave my Stratux around.
-
-Positive. AHRS does not work in flight. Coordinated turns will read as climbs, because the needed code to blend sensor data is not yet working.
-
+* RY836AI -> Pi
+    1. VDD -> PIN 02 (5v) or PIN 01 (3.3 v) (power as required by the board)
+    1. GND -> PIN 06 (power ground)
+    1. SDA1 -> PIN 03 (AHRS)
+    1. SCL1 -> PIN 05 (AHRS)
+    
 ## How do I view Stratux status? How do I change Stratux settings?
 
-Visit the status page by connecting to the Stratux Wifi hotspot and visiting http://192.168.10.1 in a browser. You can view status (traffic, weather, GPS) and change configurations.
+Visit the status page by connecting to the Stratux Wifi hotspot and visiting http://192.168.10.1 in a browser. You can view status (traffic, weather, GPS, AHRS) and change configurations.
 
 ## I have two SDRs and used tuned antennas.  How do I ensure Stratux uses the correct SDR for the antenna hooked up to it?
 
