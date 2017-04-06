@@ -24,7 +24,7 @@ Wire your chip up as follows:
 
 Wire your chip up as follows:
 
-* RY836AI -> Pi
+* AHRS Board -> Pi
     1. VDD -> PIN 02 (5v) or PIN 01 (3.3 v) (power as required by the board)
     1. GND -> PIN 06 (power ground)
     1. SDA1 -> PIN 03 (AHRS)
