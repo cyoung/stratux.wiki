@@ -18,9 +18,9 @@ Or directly on the machine, login with username pi password raspberry
     make install
     service stratux start
 
-Explanation
-"sudo" enables supervisor privileges
-stopping the stratux service releases the executable files in use and also frees up processing capacity
-"make" invokes the Unix make process with the configuration file Makefile in the stratux directory
-"make install" makes that target, creating a new image file
-starting the stratux service runs the program again
+### Explanation
+- `sudo` enables supervisor privileges
+- stopping the stratux service releases the executable files in use and also frees up processing capacity
+- `make` invokes the Unix make process with the configuration file Makefile in the stratux directory
+- `make install` makes that target, creating a new image file
+- starting the stratux service runs the program again
