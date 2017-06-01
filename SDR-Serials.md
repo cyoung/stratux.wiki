@@ -1,4 +1,14 @@
 [Read this for some background and updated information](https://github.com/cyoung/stratux/pull/279)
+***
+
+Stratux has a script to automate this process now.
+
+1) [SSH into Stratux](https://github.com/cyoung/stratux/wiki/SSH-into-Stratux) and do:
+2) Type `sdr-tool.sh`
+
+***
+
+
 
 [SSH into Stratux](https://github.com/cyoung/stratux/wiki/SSH-into-Stratux) and do:
 
