@@ -1,6 +1,19 @@
 ### This script will allow you to change the SSID of your Stratux, Change the WiFi channel, and enable or disable WiFi security.
 
-### USAGE
+### If you want to simply enable security on your default stratux network, follow these steps.
+Secure your Stratux
+1. [SSH into your Stratux](https://github.com/cyoung/stratux/wiki/SSH-into-Stratux)
+2. type `sudo su -`
+3. type `secure`
+4. READ THE SCREEN
+
+Open your Stratux
+1. [SSH into your Stratux](https://github.com/cyoung/stratux/wiki/SSH-into-Stratux)
+2. type `sudo su -`
+3. type `open`
+4. READ THE SCREEN
+
+### Full Hostapd Manager USAGE details
 
 Typing `hostapd_manager.sh` will run the script and display the help file but not make any changes to your Stratux.
 
