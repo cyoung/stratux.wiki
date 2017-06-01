@@ -1,4 +1,4 @@
-## [New script to automate the process here.](https://github.com/cyoung/stratux/wiki/Change-SSID,-Channel,-or-Encryption)
+## [!! New script to automate the process here. !!](https://github.com/cyoung/stratux/wiki/Change-SSID,-Channel,-or-Encryption)
 
 ### This page is left for links only. Please see this link above for the latest info!!
 
