@@ -1,7 +1,7 @@
 [Read this for some background and updated information](https://github.com/cyoung/stratux/pull/279)
 ***
 
-Stratux has a script to automate this process now.
+Stratux has a script to automate this process of setting the SDR Serials.
 
 1) [SSH into Stratux](https://github.com/cyoung/stratux/wiki/SSH-into-Stratux) and do:
 2) Type `sdr-tool.sh`
