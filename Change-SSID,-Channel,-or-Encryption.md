@@ -55,13 +55,13 @@ You can also combine options like this:
 
 `./hostapd_manager.sh -s stratux -o`  - This will set the SSID to stratux and remove Security
 
-#### The script will ask you to confirm the settings you choose and restart all the required services.
-#### If you are connected to your Stratux via SSH through 192.168.10.1 then you will be disconnected, as the wifi needs to be restarted. 
+### The script will ask you to confirm the settings you choose and restart all the required services.
+### If you are connected to your Stratux via SSH through 192.168.10.1 then you will be disconnected, as the wifi needs to be restarted. 
 
 Here is a link to a Reddit post which might help answer a few questions if you're stuck.[Trying to create the SSID, channel change sctipt](https://www.reddit.com/r/stratux/comments/4ee872/trying_to_create_the_ssid_channel_change_script?sort=old)
 
 ***
-###If you change the SSID of your stratux it might need to be changed in your EFB apps also!!!!
+### If you change the SSID of your stratux it might need to be changed in your EFB apps also!!!!
 ***
 
 Info on WiFi Channels:
