@@ -39,21 +39,21 @@ Help documentation for hostapd_manager.sh.
 
 ***Examples:***
 
-`./hostapd_manager.sh -s stratux-N3558D`  -This will set the SSID(WiFi name) of your Stratux to "stratux-N3558D"
+`hostapd_manager.sh -s stratux-N3558D`  -This will set the SSID(WiFi name) of your Stratux to "stratux-N3558D"
 
-`./hostapd_manager.sh -c 6`  -This will set the wireless channel to 6. Channels must be from 1 to 13
+`hostapd_manager.sh -c 6`  -This will set the wireless channel to 6. Channels must be from 1 to 13
 
-`./hostapd_manager.sh -e`  -This will turn on WiFi Security and set the password to "SquawkDirtyToMe!". Passwords must be from 8 to 63 characters
+`hostapd_manager.sh -e`  -This will turn on WiFi Security and set the password to "SquawkDirtyToMe!". Passwords must be from 8 to 63 characters
 
-`./hostapd_manager.sh -p SquawkDirty!`  -This will turn on WiFi Security and set the password to "SquawkDirty!". Passwords must be from 8 to 63 characters
+`hostapd_manager.sh -p SquawkDirty!`  -This will turn on WiFi Security and set the password to "SquawkDirty!". Passwords must be from 8 to 63 characters
 
-`./hostapd_manager.sh -o`  -This will remove the WiFi security.
+`hostapd_manager.sh -o`  -This will remove the WiFi security.
 
 You can also combine options like this:
 
-`./hostapd_manager.sh -s stratux-N3558D -e -c 6`  -SSID, Security, and Channel will all be changed. 
+`hostapd_manager.sh -s stratux-N3558D -e -c 6`  -SSID, Security, and Channel will all be changed. 
 
-`./hostapd_manager.sh -s stratux -o`  - This will set the SSID to stratux and remove Security
+`hostapd_manager.sh -s stratux -o`  - This will set the SSID to stratux and remove Security
 
 ### The script will ask you to confirm the settings you choose and restart all the required services.
 ### If you are connected to your Stratux via SSH through 192.168.10.1 then you will be disconnected, as the wifi needs to be restarted. 
