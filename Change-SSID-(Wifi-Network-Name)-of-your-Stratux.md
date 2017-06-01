@@ -1,5 +1,7 @@
 ## [New script to automate the process here.](https://github.com/cyoung/stratux/wiki/Change-SSID,-Channel,-or-Encryption)
 
+### This page is left for links only. Please see this link above for the latest info!!
+
 
 This new version can, not only change the SSID but the channel and encrypt the connection also.
 
