@@ -36,6 +36,11 @@ Visit the status page by connecting to the Stratux Wifi hotspot and visiting htt
 
 ## I have two SDRs and used tuned antennas.  How do I ensure Stratux uses the correct SDR for the antenna hooked up to it?
 
+***
+There is a script to automate this now. See [SDR Serials](https://github.com/cyoung/stratux/wiki/SDR-Serials)
+
+***
+
 [Read this for some background and updated information](https://github.com/cyoung/stratux/pull/279)
 
 You can name the SDRs to let Stratux know which to use for which purpose.
