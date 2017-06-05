@@ -38,3 +38,9 @@ SDR0 Serial: stx:978:0
 SDR1 Serial: stx:1090:0
 
 If both SDRs are turned on in the settings and SDR0 fails, SDR1 will only be 1090 and you will loose 978 data
+
+***
+
+Here is a link to the way yo calibrate till I get time to either write a script or a walkthrough here
+
+https://www.reddit.com/r/stratux/comments/4d8qof/sdr_string_format/
