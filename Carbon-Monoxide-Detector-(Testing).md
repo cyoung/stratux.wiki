@@ -12,6 +12,9 @@ Using a SPDT Switch as a "Silence alarm Switch"
 GPIO 2 as a "CO ALARM" output (Normally low).
 GPIO 3 as a "Silence Warning" output (Normally High).
 
+Invert states when alarm is asserted (Pull alarm high and silence low).
+
 Basic Diagram for wiring of 3.3v LED and Active Buzzer:
 ![](http://i.imgur.com/HxIrKMu.png)
 
+This allows for a warning buzzer if Switch is still in silent when alarm is low and silence warning is high.
