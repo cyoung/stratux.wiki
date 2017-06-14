@@ -1,0 +1,17 @@
+## Notes for I2C Carbon Monoxide (MQ9 Gas) sensor and alarm.
+CO Sensor used: ADC121C_MQ9 from ControlEverything: https://www.controleverything.com/content/Gas?sku=ADC121C_I2CGAS_MQ9
+
+Address 0x50 data 0x00 2 bytes, 12 bits for ppm.
+
+Code to come (Python first probably, then GoCode) for sensing.
+
+### Alarm Circuit:
+Stealing GPIO 2 and 3, and the nearby ground (Pins 13/15 and 14) for this
+
+Using a SPDT Switch as a "Silence alarm Switch"
+GPIO 2 as a "CO ALARM" output (Normally low).
+GPIO 3 as a "Silence Warning" output (Normally High).
+
+Basic Diagram for wiring of 3.3v LED and Active Buzzer:
+![](http://i.imgur.com/HxIrKMu.png)
+
