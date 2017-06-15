@@ -7,6 +7,8 @@ CO Sensor used: ADC121C_MQ9 from ControlEverything: https://www.controleverythin
 Sensor as-assembled:
 ![](http://i.imgur.com/UlwLA9W.png)
 
+Fresh air is approx. 390 PPM. To calibrate, set sensor in fresh air and burn in (power on) for 48 hours continuous. Then, turn small brass screw on blue knob while reading PPM Value. Once value is approx. 385-395 ppm consistently, sensor is calibrated.
+
 Address 0x50 data 0x00 2 bytes, 12 bits for ppm.
 
 Testing code is at [This github to be PR'd when working](https://github.com/ThatOneRoadie/stratux-cosensor)
