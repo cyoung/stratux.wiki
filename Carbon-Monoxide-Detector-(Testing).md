@@ -1,4 +1,7 @@
 ## Notes for I2C Carbon Monoxide (MQ9 Gas) sensor and alarm.
+
+Note from ForeFlight Dev team: ForeFlight currently does not process the GDL90 Maintenance Required flag in any way, so no tripping a CO alarm in ForeFlight. It'll have to be all local.
+
 CO Sensor used: ADC121C_MQ9 from ControlEverything: https://www.controleverything.com/content/Gas?sku=ADC121C_I2CGAS_MQ9
 
 Sensor as-assembled:
