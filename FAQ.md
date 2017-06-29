@@ -1,5 +1,16 @@
 Hi! Please use your browser's search functionality to explore this page. Search for things like 'AHRS' or 'ForeFlight' or 'SDR' to get to the rough location of your question.
 
+## How do I update the software?
+
+There are currently two ways to update Stratux. You can re image your SD card from an image or do a small update via .sh file.
+
+To re image your SD card you will need to download an image file usually it will look like this "stratux-v1.3b3-74909ada85.img.zip". This file is a .img file that has been compressed as a .zip file. You will need to extract the .img file from the .zip file and then you can write it to your SD card with the appropriate software for your computer (win32diskimager for windows or pi filler if you are using a MAC.)
+
+The other method often used for small updates is the .sh file. These small files contain a script along with the files that have been changed. To install a .sh file you will need a computer that is not running iOS such as Windows or macOS. You download the .sh update file and then connect to your Stratux web interface. You then go to settings and you will see a place to select a system update file, you select the .sh file you downloaded earlier and then select install system update file. Stratux will prompt you to wait 60 seconds and then to reconnect. 
+
+Sometimes after doing system updates the firmware version will appear to stay the same and this can be due to web browser caching. Check on a different web browser to confirm the update.
+
+
 ## What GPS should I use?
 
 The currently recommended unit is the remote-mounted [VK-162](https://www.amazon.com/Stratux-Vk-162-Remote-Mount-USB/dp/B01EROIUEW). The VK-172 is fully supported too, but may suffer from interference due to close proximity to the SDR. The RY835AI works well as a GPS however the AHRS implementation will not work, however the RY836AI has a newer chipset and can drive the Stratux AHRS code.
