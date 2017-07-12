@@ -173,6 +173,21 @@ the aircraft as steady as possible.
 
 *Eventually, the Stratux may auto-calibrate, so this process may be removed.*
 
+# How well does it work?
+
+I and others have performed numerous flight tests.
+Under most circumstances it performs comparably to my certified Aspen.
+Pitch and roll are usually accurate to within 2 degrees or so and there isn't much lag.
+
+I have found that at extreme pitches (20 degrees or more) it can deviate a bit more, by maybe 5 degrees.
+
+Pitch, roll and slip/skid seem to indicate quite well even in uncoordinated flight.
+
+Because the algorithm assumes that your direction of flight is along the nose of the airplane, it may start to show some errors at low airspeeds with high winds (especially crosswinds), or in very severely uncoordinated flight such as a spin.
+My recommendation: if you enter an inadvertent spin, don't stare at your tablet!  Follow the POH recovery procedure.
+
+TODO: link to video of performance during typical maneuvers.
+
 # How the AHRS Algorithm Works
 
 AHRS with consumer sensors is not easy.
