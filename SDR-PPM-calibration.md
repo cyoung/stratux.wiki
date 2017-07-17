@@ -44,3 +44,8 @@ If both SDRs are turned on in the settings and SDR0 fails, SDR1 will only be 109
 Here is a link to the way you calibrate till I get time to either write a script or a walkthrough here
 
 https://www.reddit.com/r/stratux/comments/4d8qof/sdr_string_format/
+
+***
+### Script is made!!
+
+https://github.com/cyoung/stratux/wiki/SDR-Serials
