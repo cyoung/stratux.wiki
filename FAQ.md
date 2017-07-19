@@ -2,6 +2,10 @@ Hi! Please use your browser's search functionality to explore this page. Search 
 
 ## How do I update the software?
 
+A photographic guide to the .sh update process is here. 
+
+http://imgur.com/a/sKsjt
+
 There are currently two ways to update Stratux. You can re image your SD card from an image or do a small update via .sh file.
 
 To re image your SD card you will need to download an image file usually it will look like this "stratux-v1.3b3-74909ada85.img.zip". This file is a .img file that has been compressed as a .zip file. You will need to extract the .img file from the .zip file and then you can write it to your SD card with the appropriate software for your computer (win32diskimager for windows or pi filler if you are using a MAC.)
