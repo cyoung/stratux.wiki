@@ -21,7 +21,7 @@ The currently recommended unit is the remote-mounted [VK-162](https://www.amazon
 
 ## Is AHRS working? Can I use Stratux to power [my EFB]'s synthetic vision?
 
-AHRS functionality is currently a GPS Pseudo AHRS but beta testing a full AHRS implementation based on the MPU 9250 is ongoing. Support for synthetic vision within EFB's is up to the EFB developers.
+If you have an MPU-9250 IMU chip connected, yes, full AHRS is working (as of software release 1.4r1).  See the [AHRS FAQ](https://github.com/cyoung/stratux/wiki/All-About-AHRS).  If you don't have an MPU-9250 connected, Stratux will output a GPS-based pseudo-AHRS.  Either method will power synthetic vision.
 
 ## How should I wire the RY836AI GPS/AHRS chipset?
 
