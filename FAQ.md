@@ -1,5 +1,15 @@
 Hi! Please use your browser's search functionality to explore this page. Search for things like 'AHRS' or 'ForeFlight' or 'SDR' to get to the rough location of your question.
 
+## How do I view Stratux status? How do I change Stratux settings?
+
+Visit the status page by connecting to the Stratux Wifi hotspot and visiting http://192.168.10.1 in a browser. You can view status (traffic, weather, GPS, AHRS) and change configurations.
+
+## Sometimes I see a traffic target that is following close behind me.
+
+This is known as a TIS-B shadow. It is caused by you flying into the hockey puck of an ADS-B out equipped aircraft. That aircraft lights up the ground towers and your radar return is uplinked so that they can see your non-equipped aircraft. What you are seeing is your own radar return that is slightly delayed. 
+
+This is a common problem of all ADS-B in only equipped aircraft. If your aircraft only has a mode-C transponder then it is not possible to hide these targets.  If you have ADS-B out the filtering is automatic. If you have a mode-S transponder then you can look up your mode-s code in the FAA registry and enter it into the settings tab of the web interface.
+
 ## How do I update the software?
 
 A photographic guide to the .sh update process is here. 
@@ -45,9 +55,6 @@ Wire your chip up as follows:
     1. SDA1 -> PIN 03 (AHRS)
     1. SCL1 -> PIN 05 (AHRS)
     
-## How do I view Stratux status? How do I change Stratux settings?
-
-Visit the status page by connecting to the Stratux Wifi hotspot and visiting http://192.168.10.1 in a browser. You can view status (traffic, weather, GPS, AHRS) and change configurations.
 
 ## I have two SDRs and used tuned antennas.  How do I ensure Stratux uses the correct SDR for the antenna hooked up to it?
 
