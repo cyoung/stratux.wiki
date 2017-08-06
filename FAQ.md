@@ -27,11 +27,11 @@ Sometimes after doing system updates the firmware version will appear to stay th
 
 ## What GPS should I use?
 
-The currently recommended unit is the remote-mounted [VK-162](https://www.amazon.com/Stratux-Vk-162-Remote-Mount-USB/dp/B01EROIUEW). The VK-172 is fully supported too, but may suffer from interference due to close proximity to the SDR. The RY835AI works well as a GPS however the AHRS implementation will not work, however the RY836AI has a newer chipset and can drive the Stratux AHRS code.
+The currently recommended unit is the remote-mounted [VK-162](https://www.amazon.com/Stratux-Vk-162-Remote-Mount-USB/dp/B01EROIUEW) or the internally mounted [GPYes](https://www.amazon.com/gp/product/B0716BK5NT). They are both the same internally and the only difference is the USB cable length. An externally mounted GPS will always get a better signal than an internal one so the choice is between portability or accuracy. The internal GPYes will get more than enough accuracy to drive AHRS.
 
 ## Is AHRS working? Can I use Stratux to power [my EFB]'s synthetic vision?
 
-If you have an MPU-9250 IMU chip connected, yes, full AHRS is working (as of software release 1.4r1).  See the [AHRS FAQ](https://github.com/cyoung/stratux/wiki/All-About-AHRS).  If you don't have an MPU-9250 connected, Stratux will output a GPS-based pseudo-AHRS.  Either method will power synthetic vision.
+If you have an MPU-9250 IMU chip connected, yes, full AHRS is working (as of software release 1.4r1).  See the [AHRS FAQ](https://github.com/cyoung/stratux/wiki/All-About-AHRS).  If you don't have an MPU-9250 connected, Stratux will output a GPS-based pseudo-AHRS.  Either method will power synthetic vision but support for this is up to the EFB vendor.
 
 ## How should I wire the RY836AI GPS/AHRS chipset?
 
