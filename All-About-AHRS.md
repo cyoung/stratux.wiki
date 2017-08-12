@@ -55,10 +55,8 @@ Most of the boards containing the MPU9250 will also contain a BMP280.
 The pinout is similar to the above, but you should connect to SDA2/SCL2 instead
 if you have a separate board.
 
-Currently (July 2017), AHRS is still in beta and hasn't been merged into the Stratux
-master branch.  To get software AHRS support, download the latest
-update-stratux-vX.XBX-XXXXXXXXXX.sh from http://updates.stratux.me/builds/
-Only the vX.XbX (b for beta) updates support AHRS.
+AHRS is still in beta but has been merged into the Stratux
+master branch as of 1.4r1.  
 
 # Setup
 
