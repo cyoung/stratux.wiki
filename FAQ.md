@@ -42,8 +42,9 @@ Wire your chip up as follows:
     1. GND -> PIN 06 (power)
     1. SDA1 -> PIN 03 (AHRS)
     1. SCL1 -> PIN 05 (AHRS)
-    1. TXD -> PIN 10 (GPS)
-    1. RXD -> PIN 08 (GPS)
+
+Use the USB connection for GPS data.    
+
 
 ## How should I wire an MPU 9250 AHRS chipset?
 
