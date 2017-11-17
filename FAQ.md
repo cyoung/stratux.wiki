@@ -18,9 +18,9 @@ http://imgur.com/a/sKsjt
 
 There are currently two ways to update Stratux. You can re image your SD card from an image or do a small update via .sh file.
 
-To re image your SD card you will need to download an image file usually it will look like this "stratux-v1.3b3-74909ada85.img.zip". This file is a .img file that has been compressed as a .zip file. You will need to extract the .img file from the .zip file and then you can write it to your SD card with the appropriate software for your computer (win32diskimager for windows or pi filler if you are using a MAC.)
+To re image your SD card you will need to download an image file usually it will look like this "stratux-v1.3b3-74909ada85.img.zip". This file is a .img file that has been compressed as a .zip file. You will need to extract the .img file from the .zip file and then you can write it to your SD card with the appropriate software for your computer (Eetcher for windows or pi filler if you are using a MAC.)
 
-The other method often used for small updates is the .sh file. These small files contain a script along with the files that have been changed. To install a .sh file you will need a computer that is not running iOS such as Windows or macOS. You download the .sh update file and then connect to your Stratux web interface. You then go to settings and you will see a place to select a system update file, you select the .sh file you downloaded earlier and then select install system update file. Stratux will prompt you to wait 60 seconds and then to reconnect. 
+The other method often used for small updates is the .sh file. These small files contain a script along with the files that have been changed. You cannot install a .sh file from a device running iOS so you will need a computer running Windows or macOS to do this. You download the .sh update file and then connect to your Stratux web interface. You then go to settings and you will see a place to select a system update file, you select the .sh file you downloaded earlier and then select install system update file. Stratux will prompt you to wait 60 seconds and then to reconnect. 
 
 Sometimes after doing system updates the firmware version will appear to stay the same and this can be due to web browser caching. Check on a different web browser to confirm the update.
 
