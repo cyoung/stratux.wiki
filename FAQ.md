@@ -4,6 +4,18 @@ Hi! Please use your browser's search functionality to explore this page. Search 
 
 Visit the status page by connecting to the Stratux Wifi hotspot and visiting http://192.168.10.1 in a browser. You can view status (traffic, weather, GPS, AHRS) and change configurations.
 
+## My Stratux is powered on but I cannot see the Stratux wifi network.
+
+This generally indicates a software problem has occurred that prevents your Stratux from fully booting. 
+
+The easy way to correct this is to reload the software by re imaging the SD card. If you are familiar with Linux you can connect to a monitor and see what is causing the problem.
+
+To re image your SD card you will need to download an image file usually it will look like this "stratux-v1.3b3-74909ada85.img.zip". This file is a .img file that has been compressed as a .zip file. You will need to extract the .img file from the .zip file and then you can write it to your SD card with the appropriate software for your computer (Eetcher for windows or pi filler if you are using a MAC.)
+
+Here is a youtube video that shows the entire process. 
+
+https://www.youtube.com/watch?v=fJmMdIvb8zE
+
 ## Sometimes I see a traffic target that is following close behind me.
 
 This is known as a TIS-B shadow. It is caused by you flying into the hockey puck of an ADS-B out equipped aircraft. That aircraft lights up the ground towers and your radar return is uplinked so that they can see your non-equipped aircraft. What you are seeing is your own radar return that is slightly delayed. 
