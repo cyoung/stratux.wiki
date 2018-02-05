@@ -27,7 +27,7 @@ They will lag your actual attitude, and the pitch information is not very good.)
 |---|--------------------|---------|------|------------|----------------|-----------------|-------------|
 |Stratux UI|Yes|Yes|Yes|Yes|No|Yes|No|
 |DroidEFB|Yes|Yes|No|No|No|No|No|
-|DroidEFB|Yes|No|No|No|No|Yes|Yes|
+|FlyQ|Yes|No|No|No|No|Yes|Yes|
 
 (Please add known support for other EFB's.  EFB authors: ask on the Slack #ahrs channel if you'd like to add support for another feature!)
 
