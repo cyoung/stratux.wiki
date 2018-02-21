@@ -2,7 +2,7 @@
 
 Note from ForeFlight Dev team: ForeFlight currently does not process the GDL90 Maintenance Required flag in any way, so no tripping a CO alarm in ForeFlight. It'll have to be all local.
 
-CO Sensor used: ADC121C_MQ9 from ControlEverything: https://www.controleverything.com/content/Gas?sku=ADC121C_I2CGAS_MQ9
+CO Sensor used: ADC121C_MQ9 from ControlEverything: https://store.ncd.io/product/mq-9-carbon-monoxide-combustible-gas-sensor-adc121c-12-bit-adc-i2c-mini-module/
 
 Sensor as-assembled:
 ![](http://i.imgur.com/UlwLA9W.png)
