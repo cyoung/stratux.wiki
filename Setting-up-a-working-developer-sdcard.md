@@ -24,13 +24,14 @@ If your main working environment is Linux or OS X, image the sdcard as follows:
 9. Unmount the sdcard: `sudo umount /mnt`.  Remove it from the computer, insert it in the Pi, and boot it up.
 10. Now you should easily be able to ssh into the Pi over your wired lan.
 11. Sync up the Pi's time: `systemctl start ntp` (enable if always wired).
-12. If you didn't create the `/root` and `/var` partitions, expand the filesystem: `raspi-config` and choose the option to expand the filesystem.
-13. Reboot; you can do a `df -h` to check that the filesystem is expanded or the other partitions are mounted.
-14. Install Go from https://golang.org/dl/ (ARMv6 architecture).  Use `wget` to download it and then `tar -C /usr/local -xzf go$VERSION.$OS-$ARCH.tar.gz` and add `export PATH=$PATH:/usr/local/go/bin` to `/root/.bashrc`.
+12. If you didn't create the `/root` and `/var` partitions, expand the filesystem: `raspi-config` and choose the option to expand the filesystem.  When finished, reboot.
+13. Verify that the filesystem is expanded or the other partitions are mounted with `df -h`.
+14. Install Go from https://golang.org/dl/ (ARMv6 architecture).  Use `wget` to download it and then `tar -C /root -xzf go$VERSION.linux-armv6l.tar.gz`.  If it's not already on your `$PATH` then add `export PATH=$PATH:/root/go/bin` to `/root/.bashrc`.
 15. Install git and vim: `apt-get update && apt-get install -y git vim`.
-16. For faster builds: `go get github.com/mattn/go-sqlite3`
-17. Install WiringPi static libs: `cd && git clone https://github.com/WiringPi/WiringPi.git && cd WiringPi/wiringPi && make static && make install-static` (see https://github.com/WiringPi/WiringPi/INSTALL)
+16. Clone the stratux repository from GitHub: `mkdir /root/go_path/src/github.com/cyoung && cd /root/go_path/src/github.com/cyoung && git clone https://github.com/cyoung/stratux`.
+16. Install WiringPi static libs: `cd && git clone https://github.com/WiringPi/WiringPi.git && cd WiringPi/wiringPi && make static && make install-static` (see https://github.com/WiringPi/WiringPi/INSTALL)
+17. For faster builds: `go get github.com/mattn/go-sqlite3`
 
-Now you can easily git pull, modify, build.  To build: `cd ~/stratux && make && make install`.  If you only want to build the main stratux binary, gen_gdl90, just `make xgen_gdl90 && make install`.
+Now you can easily git pull, modify, build.  To build: `cd ~/go_path/src/github.com/cyoung/stratux && make && make install`.  If you only want to build the main stratux binary, gen_gdl90, just `make xgen_gdl90 && make install`.
 
 Happy coding!
