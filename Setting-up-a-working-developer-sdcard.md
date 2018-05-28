@@ -31,6 +31,8 @@ If your main working environment is Linux or OS X, image the sdcard as follows:
 16. Clone the stratux repository from GitHub: `mkdir /root/go_path/src/github.com/cyoung && cd /root/go_path/src/github.com/cyoung && git clone https://github.com/cyoung/stratux`.
 16. Install WiringPi static libs: `cd && git clone https://github.com/WiringPi/WiringPi.git && cd WiringPi/wiringPi && make static && make install-static` (see https://github.com/WiringPi/WiringPi/INSTALL)
 17. For faster builds: `go get github.com/mattn/go-sqlite3`
+18. (Not sure if this is the right way to do this, but works for now): This is required for making dump978 libraries.  Add the following line to your `/root/.bashrc`: `export CGO_CFLAGS_ALLOW=-L/root/stratux
+`.
 
 Now you can easily git pull, modify, build.  To build: `cd ~/go_path/src/github.com/cyoung/stratux && make && make install`.  If you only want to build the main stratux binary, gen_gdl90, just `make xgen_gdl90 && make install`.
 
