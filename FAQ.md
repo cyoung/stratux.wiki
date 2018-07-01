@@ -1,5 +1,11 @@
 Hi! Please use your browser's search functionality to explore this page. Search for things like 'AHRS' or 'ForeFlight' or 'SDR' to get to the rough location of your question.
 
+## What verson of Raspberry Pi is Stratux supported on?
+
+The image files located here are designed for the Raspberry pi 3B. The 2B will also work with an Edimax wifi adapter. 
+
+The 3B+ will not work with Stratux out of the box and consumes much more power than the 3B. You can make it work by building from source.
+
 ## How do I view Stratux status? How do I change Stratux settings?
 
 Visit the status page by connecting to the Stratux Wifi hotspot and visiting http://192.168.10.1 in a browser. You can view status (traffic, weather, GPS, AHRS) and change configurations.
