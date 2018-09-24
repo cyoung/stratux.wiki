@@ -8,8 +8,8 @@ This programming can be done on the pi if you are comfortable downloading and in
 http://github.com/DiUS/cp210x-cfg is the required utility. Once that software is installed you plug the USB serial adapter in and run sudo ./cp210x-cfg -N "Stratux Serialout"
 
 If you are not comfortable doing that there is a windows utility that can do the same thing. 
-Download https://www.silabs.com/documents/public/example-code/AN721SW.zip
-Inside of that compressed file is a file called CP21xxCustomizationUtility.exe run that and then you can edit the product description. Afterwards simply hit program device to save the settings.
+Download and install https://www.silabs.com/documents/public/software/CP210x_Windows.exe
+Inside of the folder that is installed is a file called CP21xxCustomizationUtility.exe run that and then you can edit the product description. Afterwards simply hit program device to save the settings.
 
 The serial adaptor has many pins but the ones we want to use are 232T and GND. 232T is connected to the serial in port on your EFIS and GND is connected to a system ground. 
 
