@@ -26,9 +26,11 @@ They will lag your actual attitude, and the pitch information is not very good.)
 |App|Roll, Pitch|Slip/Skid|G-Load|Rate of Turn|Magnetic Heading|Pressure Altitude|Rate of Climb|
 |---|--------------------|---------|------|------------|----------------|-----------------|-------------|
 |Stratux UI|Yes|Yes|Yes|Yes|No|Yes|No|
+|iFly GPS|Yes|No|No|No|Yes|No|Yes|
 |DroidEFB|Yes|Yes|No|No|No|No|No|
 |FlyQ|Yes|No|No|No|No|No|No|
 |ForeFlight|Yes|No|No|No|Unsure, needs flight test|N/A|Yes|
+
 
 Note on ForeFlight's pressure altitude: Some iPads, such as some Minis, have a built-in barometric pressure sensor.  ForeFlight is capable of determining pressure altitude from this sensor, so I am not sure whether the pressure altitude display I see on my iPad is from the iPad's sensor or from Stratux.
 
