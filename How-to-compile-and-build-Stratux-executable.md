@@ -14,6 +14,7 @@ From a remote computer (can be over Wi-Fi or wired Ethernet), login using SSH by
 Or directly on the machine, login with username pi password raspberry
 
     sudo su -
+*** IF THERE IS A PROBLEM WITH THE CAFILE, RUN date -s "Tue May 7 19:40:00 UTC 2019" AND SET WITH CURRENT UTC TIME***
     raspi-config --expand-rootfs
     cd /root/
     wget https://dl.google.com/go/go1.6.linux-armv6l.tar.gz
