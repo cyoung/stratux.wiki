@@ -15,8 +15,8 @@ Or directly on the machine, login with username pi password raspberry
 
     sudo su -
     cd /root/
-    wget https://dl.google.com/go/go1.10.4.linux-armv6l.tar.gz
-    tar -zxvf go1.10.4.linux-armv6l.tar.gz
+    wget https://dl.google.com/go/go1.8.linux-armv6l.tar.gz
+    tar -zxvf go1.8.linux-armv6l.tar.gz
     git clone --recursive https://github.com/cyoung/stratux
     cd stratux
     service stratux stop
