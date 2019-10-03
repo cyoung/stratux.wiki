@@ -4,7 +4,7 @@ Hi! Please use your browser's search functionality to explore this page. Search 
 
 The image files located here are designed for the Raspberry pi 3B. The 2B will also work with an Edimax wifi adapter. 
 
-The 3B+ will not work with Stratux out of the box and consumes much more power than the 3B. You can make it work by building from source.
+The 3B+ will not work with Stratux out of the box and consumes much more power than the 3B. There is an experimental image that supports the 3B+ and Zero W available here. https://github.com/cyoung/stratux/issues/768
 
 ## How do I view Stratux status? How do I change Stratux settings?
 
@@ -45,35 +45,11 @@ Sometimes after doing system updates the firmware version will appear to stay th
 
 ## What GPS should I use?
 
-The currently recommended unit is the remote-mounted [VK-162](https://www.amazon.com/Stratux-Vk-162-Remote-Mount-USB/dp/B01EROIUEW) or the internally mounted [GPYes](https://www.amazon.com/gp/product/B0716BK5NT). They are both the same internally and the only difference is the USB cable length. An externally mounted GPS will always get a better signal than an internal one so the choice is between portability or accuracy. The internal GPYes will get more than enough accuracy to drive AHRS.
+The currently recommended unit is the remote-mounted [VK-162](https://www.amazon.com/Stratux-Vk-162-Remote-Mount-USB/dp/B01EROIUEW) or the internally mounted [GPYes](https://www.amazon.com/gp/product/B0716BK5NT). They are both the same internally and the only difference is the USB cable length. An externally mounted GPS will always get a better signal than an internal one so the choice is between portability or accuracy. The internal GPYes will get more than enough accuracy to drive AHRS. 
 
 ## Is AHRS working? Can I use Stratux to power [my EFB]'s synthetic vision?
 
-If you have an MPU-9250 IMU chip connected, yes, full AHRS is working (as of software release 1.4r1).  See the [AHRS FAQ](https://github.com/cyoung/stratux/wiki/All-About-AHRS).  If you don't have an MPU-9250 connected, Stratux will output a GPS-based pseudo-AHRS.  Either method will power synthetic vision but support for this is up to the EFB vendor.
-
-## How should I wire the RY836AI GPS/AHRS chipset?
-
-Wire your chip up as follows:
-
-* RY836AI -> Pi
-    1. VDD -> PIN 02 (power)
-    1. GND -> PIN 06 (power)
-    1. SDA1 -> PIN 03 (AHRS)
-    1. SCL1 -> PIN 05 (AHRS)
-
-Use the USB connection for GPS data.    
-
-
-## How should I wire an MPU 9250 AHRS chipset?
-
-Wire your chip up as follows:
-
-* AHRS Board -> Pi
-    1. VDD -> PIN 02 (5v) or PIN 01 (3.3 v) (power as required by the board)
-    1. GND -> PIN 06 (power ground)
-    1. SDA1 -> PIN 03 (AHRS)
-    1. SCL1 -> PIN 05 (AHRS)
-    
+If you have a Stratux AHRS module connected, yes, full AHRS is working (as of software release 1.4r1).  See the [AHRS FAQ](https://github.com/cyoung/stratux/wiki/All-About-AHRS).  If you don't have an MPU-9250 connected, Stratux will output a GPS-based pseudo-AHRS.  Either method will power synthetic vision but support for this is up to the EFB vendor.
 
 ## I have two SDRs and used tuned antennas.  How do I ensure Stratux uses the correct SDR for the antenna hooked up to it?
 
