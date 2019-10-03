@@ -6,13 +6,13 @@ Enabling AHRS on your Stratux will provide the following data to your EFB
 * Slip/Skid
 * G-Load
 * Rate of Turn
+* Pressure Altitude
+* Rate of Climb
 
 In a future release:
 * Magnetic Heading
 
-Optional (with a Bosch BMP280 Pressure Sensor):
-* Pressure Altitude
-* Rate of Climb
+
 
 The attitude indicator and G-meter on the GPS/AHRS page will also be enabled
 if you don't have an EFB that uses AHRS information.
@@ -37,9 +37,8 @@ Note on ForeFlight's pressure altitude: Some iPads, such as some Minis, have a b
 (Please add known support for other EFB's.  EFB authors: ask on the Slack #ahrs channel if you'd like to add support for another feature!)
 
 # Requirements
-All that is required to enable AHRS on your Stratux is to add an
-Invensense MPU9250 board (*IMU*, or Inertial Measurement Unit).
-Several are commercially available that are designed to work with Stratux.
+All that is required to enable AHRS on your Stratux is to add a
+Stratux AHRS board (*IMU*, or Inertial Measurement Unit).
 You can just plug these in directly.
 You can also buy a bare MPU9250 board from SparkFun, AdaFruit, etc. if you want to do a little soldering.
 
