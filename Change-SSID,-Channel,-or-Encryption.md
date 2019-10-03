@@ -1,3 +1,6 @@
+As of Stratux version 1.5b2 the SSID, Channel and encryption are configurable via the settings tab on the web interface (192.168.10.1). If you enable encryption be sure to make the password memorable as there is no easy way to retrieve it!
+
+
 ### This script will allow you to change the SSID of your Stratux, Change the WiFi channel, and enable or disable WiFi security.
 
 ### If you want to simply enable security on your default stratux network, follow these steps.
