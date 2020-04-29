@@ -19,8 +19,9 @@ Or directly on the machine, login with username pi password raspberry
     raspi-config --expand-rootfs
     reboot
     cd /root/
-    wget https://dl.google.com/go/go1.9.linux-armv6l.tar.gz
-    tar -zxvf go1.9.linux-armv6l.tar.gz
+    wget https://dl.google.com/go/go1.14.2.linux-armv6l.tar.gz
+    tar -zxvf go1.14.2.linux-armv6l.tar.gz
+    set GO111MODULE=on
     git clone --recursive https://github.com/cyoung/stratux
     cd stratux
     service stratux stop
@@ -31,6 +32,12 @@ Or directly on the machine, login with username pi password raspberry
 ### Explanation
 - `sudo` enables supervisor privileges
 - stopping the stratux service releases the executable files in use and also frees up processing capacity
+- `set GO111MODULE=on` enables new Go package manager functionality 
 - `make` invokes the Unix make process with the configuration file Makefile in the stratux directory
 - `make install` makes that target, creating a new image file
 - starting the stratux service runs the program again
+
+NOTE: If you running make fails with an error about an invalid in #cgo CFLAGS, may have to make a minor modification to ~/stratux/godump978/godump978.go.  Find the line that reads:
+  #cgo CFLAGS: -L../
+and change it to:
+  #cgo CFLAGS: -I../
