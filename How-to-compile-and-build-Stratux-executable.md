@@ -37,7 +37,7 @@ Or directly on the machine, login with username pi password raspberry
 - `make install` makes that target, creating a new image file
 - starting the stratux service runs the program again
 
-NOTE 1: If `make` fails with an error about an invalid flag in `#cgo CFLAGS`, may have to make a minor modification to `~/stratux/godump978/godump978.go`.  Find the line that reads:
+NOTE 1: If `make` fails with an error about an invalid flag in `#cgo CFLAGS`, may have to make a minor modification to `~/stratux/godump978/godump978_exports.go`.  Find the line that reads:
   `#cgo CFLAGS: -L../`
 and change it to:
   `#cgo CFLAGS: -I../`
