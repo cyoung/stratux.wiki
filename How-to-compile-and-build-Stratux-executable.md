@@ -47,7 +47,7 @@ NOTE 2: If `make install` fails with an error about copying fancontrol, you may 
 Then run `make` and `make install` again.  
 
 
-NOTE 3: If `make` fails with an error about C.rtlsdr_set_bias_tee see (note)[https://github.com/cyoung/stratux/issues/628] about building librtlsdr, which amounts to:
+NOTE 3: If `make` fails with an error about C.rtlsdr_set_bias_tee see [note](https://github.com/cyoung/stratux/issues/628) about building librtlsdr, which amounts to:
 ```
 cd ~/tmp
 git clone git@github.com:jpoirier/librtlsdr.git
