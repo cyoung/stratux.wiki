@@ -1,0 +1,16 @@
+A more convenient shutdown method, without the need to access the web interface.
+
+Place the links you need in the home screen of your device (both Android and iOS). The links appear like any other app.
+
+To add the links:
+ - open the browsers menu 
+ - select "Add to Home Screen"
+ - assign an appropriate name
+
+When you need to shutdown, simply press on the home screen button and the Stratux will shutdown.
+.
+
+Shutdown: http://192.168.10.1/shutdown
+.
+
+Reboot: http://192.168.10.1/reboot
