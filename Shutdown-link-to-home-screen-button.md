@@ -8,9 +8,7 @@ To add the links:
  - assign an appropriate name
 
 When you need to shutdown, simply press on the home screen button and the Stratux will shutdown.
-.
 
 Shutdown: http://192.168.10.1/shutdown
-.
 
 Reboot: http://192.168.10.1/reboot
