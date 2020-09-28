@@ -1,4 +1,4 @@
-A more convenient shutdown method, without the need to access the web interface.
+A more direct shutdown method, without the need to access the web interface.
 
 Place the links you need in the home screen of your device (both Android and iOS). The links appear like any other app.
 
@@ -12,6 +12,12 @@ When you need to shutdown, simply press on the home screen button and the Stratu
 Shutdown: http://192.168.10.1/shutdown
 
 Reboot: http://192.168.10.1/reboot
+
+***
+iOS only:
+
+A more elegant way on iOS involves the creation of a custom profile with Apple Configurator loaded with the links and personalized icons.
+This profile is then transferred to the device where the icons (shortcuts) act as push buttons.
 
 ***
 
