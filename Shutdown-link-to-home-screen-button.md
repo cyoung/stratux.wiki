@@ -12,3 +12,6 @@ When you need to shutdown, simply press on the home screen button and the Stratu
 Shutdown: http://192.168.10.1/shutdown
 
 Reboot: http://192.168.10.1/reboot
+
+-Working on [Stratux - European edition](https://github.com/b3nn0/stratux)-
+Update accordingly if working on Stratux as well.
