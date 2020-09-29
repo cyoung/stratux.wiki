@@ -19,6 +19,9 @@ iOS only:
 A more elegant way on iOS involves the creation of a custom profile with Apple Configurator loaded with the links and personalized icons.
 This profile is then transferred to the device where the icons (shortcuts) act as push buttons.
 
+![shutdown 2](https://user-images.githubusercontent.com/60190549/94572891-cdaa9280-0271-11eb-9f3f-95b74aefabaa.PNG)
+
+![shutdown 1](https://user-images.githubusercontent.com/60190549/94572889-cc796580-0271-11eb-89fb-5875c538931c.PNG)
 ***
 
 Working on [Stratux - European edition](https://github.com/b3nn0/stratux)
