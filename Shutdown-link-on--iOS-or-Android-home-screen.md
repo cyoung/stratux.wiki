@@ -24,7 +24,7 @@ A more elegant way on iOS involves the creation of a custom profile with Apple C
 
 The profile is then transferred to the device where the icons are then displayed.
 
-![shutdown 2](https://user-images.githubusercontent.com/60190549/94572891-cdaa9280-0271-11eb-9f3f-95b74aefabaa.PNG)
+![shutdown 2](https://user-images.githubusercontent.com/60190549/94580938-c936a780-027a-11eb-9e79-de03300c97d7.PNG)
 
 ![shutdown 1](https://user-images.githubusercontent.com/60190549/94572889-cc796580-0271-11eb-89fb-5875c538931c.PNG)
 
