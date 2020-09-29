@@ -17,7 +17,7 @@ Reboot: http://192.168.10.1/reboot
 iOS only:
 
 A more elegant way on iOS involves the creation of a custom profile with Apple Configurator loaded with the links and personalized icons.
-This profile is then transferred to the device where the icons (shortcuts) act as push buttons.
+This profile is then transferred to the device where the icons (shortcuts) act as push buttons (Yellow = Reboot / Red = Shutdown).
 
 ![shutdown 2](https://user-images.githubusercontent.com/60190549/94572891-cdaa9280-0271-11eb-9f3f-95b74aefabaa.PNG)
 
