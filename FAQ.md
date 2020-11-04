@@ -1,6 +1,6 @@
 Hi! Please use your browser's search functionality to explore this page. Search for things like 'AHRS' or 'ForeFlight' or 'SDR' to get to the rough location of your question.
 
-## What verson of Raspberry Pi is Stratux supported on?
+## What version of Raspberry Pi is Stratux supported on?
 
 The image files located here are designed for the Raspberry pi 3B. The 2B will also work with an Edimax wifi adapter. 
 
