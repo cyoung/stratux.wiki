@@ -1,0 +1,1 @@
+See https://github.com/b3nn0/stratux/wiki/SafeSky-integration
