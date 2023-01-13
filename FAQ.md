@@ -16,9 +16,12 @@ This generally indicates a software problem has occurred that prevents your Stra
 
 The easy way to correct this is to reload the software by re imaging the SD card. If you are familiar with Linux you can connect to a monitor and see what is causing the problem.
 
-To re image your SD card you will need to download an image file usually it will look like this "stratux-v1.3b3-74909ada85.img.zip". This file is a .img file that has been compressed as a .zip file. You will need to extract the .img file from the .zip file and then you can write it to your SD card with the appropriate software for your computer (Eetcher for windows or pi filler if you are using a MAC.)
+To re image your SD card you will need to download an image file usually it will look like this "[stratux-v1.6r1-eu028-32d5e58b-us.img.zip](https://github.com/cyoung/stratux/releases/download/v1.6r1-eu28-us/stratux-v1.6r1-eu028-32d5e58b-us.img.zip)". This file is a .img file that has been compressed as a .zip file. You will need to extract the .img file from the .zip file and then you can write it to your SD card with the appropriate software for your computer (Eetcher for windows or pi filler if you are using a MAC.)
 
-Here is a youtube video that shows the entire process. 
+You can find the latest software images here. 
+https://github.com/cyoung/stratux/releases
+
+Here is a youtube video that shows the entire process. The links to Stratux.me are no longer valid but all they did was link to the location listed above. 
 
 https://www.youtube.com/watch?v=fJmMdIvb8zE
 
