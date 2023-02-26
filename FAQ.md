@@ -4,7 +4,7 @@ Hi! Please use your browser's search functionality to explore this page. Search 
 
 The image files located here are designed for the Raspberry pi 3B. The 2B will also work with an Edimax wifi adapter. 
 
-The 3B+/4B will not work with Stratux out of the box and consumes much more power than the 3B. There is an experimental image that supports the 3B+/4B and Zero W available here. https://github.com/cyoung/stratux/issues/768
+The 3B+/4B will work with the latest versions of Stratux however they consume much more power than the 3B. 
 
 ## How do I view Stratux status? How do I change Stratux settings?
 
