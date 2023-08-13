@@ -1,3 +1,5 @@
+## This wiki is outdated. Now stratux support GPS module via uart natively. We don't need to install gpsd anymore
+
 Two different setups, depending on Pi version:
 
 here are the steps that you need to follow for the Pi 1 and 2
