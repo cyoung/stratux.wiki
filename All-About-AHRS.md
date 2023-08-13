@@ -1,5 +1,3 @@
-# It's outdated. Now stratux support GPS module via uart natively. We don't need to install gpsd anymore
-
 # What AHRS Provides
 
 Enabling AHRS on your Stratux will provide the following data to your EFB
