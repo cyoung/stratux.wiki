@@ -1,3 +1,5 @@
+# It's outdated. Now stratux support GPS module via uart natively. We don't need to install gpsd anymore
+
 # What AHRS Provides
 
 Enabling AHRS on your Stratux will provide the following data to your EFB
@@ -262,3 +264,4 @@ It goes without saying that a self-built attitude indicator system that can pote
 Even then, you would be very wise to fly partial panel on certified instruments and use any such system as this only as a cross-reference.
 
 If this software ever serves just to provide some comfort to a pilot in an event such as I experienced, it will have served its purpose. Its purpose is not to save your life.
+***
