@@ -1,6 +1,7 @@
 There are a few EFIS's manufacturers who support GDL90 over RS-232 and Stratux can send data to them with some additional hardware. 
 
 For serial data to be output you will need a CP2102 based USB to serial adapter that supports RS-232 voltage levels. This adapter will need to be programmed with a product description of "Stratux Serialout" so that Stratux can tell what function it is supposed to do.
+To output Flarm-NMEA instead of GDL90, you can set the description to "Stratux Serialout NMEA".
 
 Preprogrammed USB serial adapters are available from the Stratux store on amazon https://www.amazon.com/dp/B01N7RNFRJ/
 
