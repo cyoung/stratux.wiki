@@ -2,7 +2,7 @@ Hi! Please use your browser's search functionality to explore this page. Search 
 
 ## What version of Raspberry Pi is Stratux supported on?
 
-The image files located here are designed for the Raspberry pi 3B. The 2B is no longer supported, last functional release is [v023](https://github.com/b3nn0/stratux/releases/tag/v1.6r1-eu023).
+The image files located here are designed for the Raspberry pi 3B. The 2B is no longer supported, last functional release is [v023](https://github.com/b3nn0/stratux/releases/tag/v1.6r1-eu023) which is the last version before switching to 64 bit. The 2B will require a wifi adapter explicitly compatible with the Raspberry Pi (not just linux).
 
 The 3B+/4B will work with the latest versions of Stratux however they consume much more power than the 3B. 
 
