@@ -2,7 +2,7 @@ Hi! Please use your browser's search functionality to explore this page. Search 
 
 ## What version of Raspberry Pi is Stratux supported on?
 
-The image files located here are designed for the Raspberry pi 3B. The 2B will also work with an Edimax wifi adapter. 
+The image files located here are designed for the Raspberry pi 3B. The 2B is no longer supported, last functional release is [v023](https://github.com/b3nn0/stratux/releases/tag/v1.6r1-eu023).
 
 The 3B+/4B will work with the latest versions of Stratux however they consume much more power than the 3B. 
 
